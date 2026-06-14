@@ -1,0 +1,15 @@
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\bin\Debug\net9.0\PaintManagementSystem.exe
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\bin\Debug\net9.0\PaintManagementSystem.deps.json
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\bin\Debug\net9.0\PaintManagementSystem.runtimeconfig.json
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\bin\Debug\net9.0\PaintManagementSystem.dll
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\bin\Debug\net9.0\PaintManagementSystem.pdb
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\obj\Debug\net9.0\PaintManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\obj\Debug\net9.0\PaintManagementSystem.AssemblyInfoInputs.cache
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\obj\Debug\net9.0\PaintManagementSystem.AssemblyInfo.cs
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\obj\Debug\net9.0\PaintManagementSystem.csproj.CoreCompileInputs.cache
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\obj\Debug\net9.0\PaintManagementSystem.sourcelink.json
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\obj\Debug\net9.0\PaintManagementSystem.dll
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\obj\Debug\net9.0\refint\PaintManagementSystem.dll
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\obj\Debug\net9.0\PaintManagementSystem.pdb
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\obj\Debug\net9.0\PaintManagementSystem.genruntimeconfig.cache
+c:\Users\Alienware\Desktop\Week1\PaintManagementSystem\obj\Debug\net9.0\ref\PaintManagementSystem.dll

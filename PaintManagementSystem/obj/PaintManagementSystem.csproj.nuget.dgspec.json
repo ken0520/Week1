@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Alienware\\Desktop\\Week1\\PaintManagementSystem\\PaintManagementSystem.csproj": {}
+    "c:\\Users\\Alienware\\Desktop\\Week1\\PaintManagementSystem\\PaintManagementSystem.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Alienware\\Desktop\\Week1\\PaintManagementSystem\\PaintManagementSystem.csproj": {
+    "c:\\Users\\Alienware\\Desktop\\Week1\\PaintManagementSystem\\PaintManagementSystem.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Alienware\\Desktop\\Week1\\PaintManagementSystem\\PaintManagementSystem.csproj",
+        "projectUniqueName": "c:\\Users\\Alienware\\Desktop\\Week1\\PaintManagementSystem\\PaintManagementSystem.csproj",
         "projectName": "PaintManagementSystem",
-        "projectPath": "C:\\Users\\Alienware\\Desktop\\Week1\\PaintManagementSystem\\PaintManagementSystem.csproj",
+        "projectPath": "c:\\Users\\Alienware\\Desktop\\Week1\\PaintManagementSystem\\PaintManagementSystem.csproj",
         "packagesPath": "C:\\Users\\Alienware\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Alienware\\Desktop\\Week1\\PaintManagementSystem\\obj\\",
+        "outputPath": "c:\\Users\\Alienware\\Desktop\\Week1\\PaintManagementSystem\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
